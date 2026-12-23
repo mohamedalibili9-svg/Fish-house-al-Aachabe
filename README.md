@@ -1,15 +1,29 @@
 # Fish House Al Aachabe
 
-Two websites in one repository.
+One project, two restaurants.
 
-| Site | Folder | Live |
-|---|---|---|
-| Majorelle | repository root (`index.html`) | https://fishhousealaachabe.vercel.app |
-| Gueliz | `gueliz/` | its own Vercel project, see below |
+- `/` opens with the underwater language screen and the dive, then two cards: **Majorelle** and **Gueliz**.
+- **Gueliz** card enters the Gueliz website (this root folder).
+- **Majorelle** card opens the Majorelle website, which lives in the `majorelle/` folder (`/majorelle/`).
 
-## Deploying the Gueliz site as a separate Vercel project
-1. On vercel.com choose **Add New → Project** and import this repository.
-2. Open **Root Directory → Edit** and select `gueliz`.
-3. Framework preset **Other**, leave build settings empty, click **Deploy**.
+Plain static site, no build step. Deploy on Vercel as **Framework: Other**, leave build settings empty, Root Directory empty.
 
-The existing Majorelle project keeps serving the root `index.html` and is not affected. Settings for the Gueliz site are explained in `gueliz/README.md`.
+## Where things are
+| What | Where |
+|---|---|
+| Gueliz settings: phone, email, Formspree, Maps links, socials, card photos | `js/config.js` |
+| Texts EN / FR / AR | `js/i18n.js` |
+| Gueliz menu (from the supplied PDF) | `js/menu-data.js`, `menu.pdf` |
+| Opening animation | `js/intro.js` |
+| Gueliz site logic and form | `js/app.js` |
+| Design | `css/style.css` |
+| Majorelle website (its own page and assets) | `majorelle/` |
+
+## Run locally
+```
+python3 -m http.server 8000
+```
+Test links: `/?locations` (skip the dive), `/?skip` (straight to Gueliz), `/?nogl` (no-WebGL fallback).
+
+## Reservations
+Gueliz posts to Formspree `https://formspree.io/f/mrpkoogr`; success shows only after Formspree confirms. No keys or secrets are stored here.
