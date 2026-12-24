@@ -4,7 +4,7 @@ window.FH_SITE = {
   config: {
     whatsapp: "212664553381", email: "alaachabefish2@gmail.com", address: "", paymentLink: "",
     formEndpoint: "https://formspree.io/f/mrpkoogr",
-    mapsLink: "https://www.google.com/maps/place/Fish+House+Al+Aachabe+-+Gueliz/@31.6403104,-8.0181752,17.15z/data=!4m16!1m9!3m8!1s0xdafefee922461e7:0x2230a37a29deb3fc!8m2!3d31.6407506!4d-7.9995448!9m1!1b1!16s%2Fg%2F11qs_c93ps!3m5!1m2!1s0xdafef06bdbfba8f:0xb91feca51fb78077!8m2!3d31.6401786!4d-8.018292!16s%2Fg%2F11y_x0tyk5"
+    mapsLink: "https://www.google.com/maps/place/Fish+House+Al+Aachabe+-+Gueliz/@31.6425591,-8.0159599,16z/data=!4m16!1m9!3m8!1s0xdafefee922461e7:0x2230a37a29deb3fc!2sFish+house+Al+Aachabe!8m2!3d31.6407506!4d-7.9995448!9m1!1b1!16s%2Fg%2F11qs_c93ps!3m5!1s0xdafef06bdbfba8f:0xb91feca51fb78077!8m2!3d31.6401786!4d-8.018292!16s%2Fg%2F11y_x0tyk5?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D"
   },
   strings: {
     en: { eyebrow: "GUELIZ · MARRAKECH · SEAFOOD", menu_h: "Our Menu", menu_p: "Fresh Seafood · Cuisine Marocaine · Saveurs de la Mer", menu_sig: "Signature menu",
