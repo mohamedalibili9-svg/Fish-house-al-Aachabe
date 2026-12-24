@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fish House Al Aachabe · Marrakech</title>
+<meta name="description" content="Fish House Al Aachabe — fresh seafood in Marrakech. Choose Majorelle or Gueliz: story, menu, opening hours, location and table reservations.">
+<meta name="theme-color" content="#041a36">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Cairo:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/chooser.css">
+</head>
+<body>
+<video id="bgv" muted loop playsinline preload="metadata" poster="assets/poster.jpg" aria-hidden="true"></video>
+<div class="veil" aria-hidden="true"></div>
+<main>
+  <img class="logo" src="assets/logo.png" alt="Fish House Al Aachabe" width="120" height="120">
+  <p class="eyebrow">FISH HOUSE AL AACHABE · MARRAKECH</p>
+  <h1 id="t">Choose your restaurant</h1>
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-l="en" aria-pressed="true">EN</button>
+    <button type="button" data-l="fr" aria-pressed="false">FR</button>
+    <button type="button" data-l="ar" aria-pressed="false" lang="ar">عربي</button>
+  </div>
+  <div class="cards">
+    <a class="card" id="c-majorelle" href="majorelle/">
+      <span class="pic" style="background-image:linear-gradient(180deg,rgba(4,20,48,0),rgba(4,20,48,.7)),url(assets/loc-majorelle.jpg)"></span>
+      <span class="body"><b>Majorelle</b><span class="hrs" id="h-majorelle"></span><span class="go" data-k="go"></span></span>
+    </a>
+    <a class="card" id="c-gueliz" href="gueliz/">
+      <span class="pic" style="background-image:linear-gradient(180deg,rgba(4,20,48,0),rgba(4,20,48,.7)),url(assets/loc-gueliz.jpg)"></span>
+      <span class="body"><b>Gueliz</b><span class="hrs" id="h-gueliz"></span><span class="go" data-k="go"></span></span>
+    </a>
+  </div>
+</main>
+<script>
+(function () {
+  var T = {
+    en: { t: "Choose your restaurant", go: "ENTER", maj: "Open 7 days a week · 12:00 PM – 11:00 PM", gue: "8:00 AM – 1:30 AM", n: "Gueliz" },
+    fr: { t: "Choisissez votre restaurant", go: "ENTRER", maj: "Ouvert 7j/7 · 12h00 – 23h00", gue: "8h00 – 1h30", n: "Guéliz" },
+    ar: { t: "اختر مطعمك", go: "دخول", maj: "كل أيام الأسبوع (7/7) · من 12:00 ظهراً حتى 11:00 مساءً", gue: "من 8:00 صباحاً حتى 1:30 بعد منتصف الليل", n: "جليز" }
+  };
+  var $ = function (i) { return document.getElementById(i); }, L = "en";
+  function save(l) { try { localStorage.setItem("fh_lang", l); } catch (e) {} }
+  function apply(l) {
+    L = l; var t = T[l], h = document.documentElement;
+    h.lang = l; h.dir = l === "ar" ? "rtl" : "ltr";
+    $("t").textContent = t.t; $("h-majorelle").textContent = t.maj; $("h-gueliz").textContent = t.gue;
+    document.querySelectorAll("[data-k=go]").forEach(function (e) { e.textContent = t.go; });
+    document.querySelector("#c-gueliz b").textContent = t.n; document.querySelector("#c-majorelle b").textContent = l === "ar" ? "ماجوريل" : "Majorelle";
+    $("c-majorelle").href = "majorelle/?lang=" + l; $("c-gueliz").href = "gueliz/?lang=" + l;
+    document.querySelectorAll(".lang button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.l === l)); });
+  }
+  document.querySelectorAll(".lang button").forEach(function (b) { b.addEventListener("click", function () { save(b.dataset.l); apply(b.dataset.l); }); });
+  document.querySelectorAll(".card").forEach(function (c) { c.addEventListener("click", function () { save(L); }); });
+  var q = null, s = null;
+  try { q = new URLSearchParams(location.search).get("lang"); } catch (e) {}
+  try { s = localStorage.getItem("fh_lang"); } catch (e) {}
+  var nav = (navigator.language || "en").slice(0, 2);
+  apply(T[q] ? q : T[s] ? s : T[nav] ? nav : "en");
+  // background: the same underwater film as the websites (small file), still picture if motion is reduced
+  var v = $("bgv"), rm = window.matchMedia && matchMedia("(prefers-reduced-motion:reduce)").matches;
+  if (!rm) { var so = document.createElement("source"); so.src = "assets/hero_720.mp4"; so.type = "video/mp4"; v.appendChild(so); v.addEventListener("playing", function () { v.classList.add("on"); }); var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+})();
+</script>
+</body>
+</html>

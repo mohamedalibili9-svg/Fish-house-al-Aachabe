@@ -1,16 +1,17 @@
 # Fish House Al Aachabe
 
-Two restaurant websites in one repository. Both are plain static sites (no build step) and use the same design.
+One website, one link, two restaurants. A plain static site (no build step): upload this folder as it is.
 
-| Folder | Restaurant | Vercel project | Address |
-|---|---|---|---|
-| `majorelle/` | Majorelle, Marrakech | `fish_house_al_aachabe` | https://fishhousealaachabe.vercel.app/ |
-| `gueliz/` | Gueliz, Marrakech | `fishhousealaachabe-gueliz` | https://fishhousealaachabe-gueliz.vercel.app/ |
+| Address | What |
+|---|---|
+| `/` | Choose your restaurant: Majorelle or Gueliz (and the language) |
+| `/majorelle/` | Majorelle, Marrakech |
+| `/gueliz/` | Gueliz, Marrakech |
 
-Each Vercel project has **Root Directory** set to its own folder (`majorelle` or `gueliz`), Framework **Other**, and empty build settings. A push to `main` redeploys both.
+Shared by both restaurants: `assets/` (pictures and the hero videos), `css/`, and `js/` (shared texts in English, French and Arabic, and the page logic).
 
-Inside each folder:
+Specific to one restaurant: `majorelle/site.js` or `gueliz/site.js` (phone, email, WhatsApp, Formspree address, Google Maps link, opening hours, texts and menu).
 
-- `js/site.js` holds everything specific to that restaurant: phone, email, WhatsApp, Formspree address, Google Maps link, texts, opening hours and menu.
-- `js/strings.js` and `js/strings.add.js` hold the shared texts in English, French and Arabic.
-- `assets/` holds the pictures and the two hero videos. To use a real photo of the restaurant on the Location card, replace `assets/loc-majorelle.jpg` or `assets/loc-gueliz.jpg` with a photo of the same name.
+To show a real photo of a restaurant, replace `assets/loc-majorelle.jpg` or `assets/loc-gueliz.jpg` with a photo of the same name. It appears on the choice page and on that restaurant's Location card.
+
+Vercel: Framework **Other**, empty build settings, Root Directory empty.

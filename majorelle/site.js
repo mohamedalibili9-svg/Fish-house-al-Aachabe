@@ -19,7 +19,7 @@ window.FH_SITE = {
   },
   /* signature menu = the printed card (picture in EN / FR / AR) + the extras card */
   menu: function (l, t, $, esc) {
-    var SIG = { en: "assets/sig-en.jpg", fr: "assets/sig-fr.jpg", ar: "assets/sig-ar.jpg" };
+    var R = window.FH_ROOT || "", SIG = { en: R + "assets/sig-en.jpg", fr: R + "assets/sig-fr.jpg", ar: R + "assets/sig-ar.jpg" };
     $("sigimg").src = SIG[l]; $("sigimg").alt = t.sig_alt; $("mt").textContent = t.mt;
     var m = t.m, h = "";
     function it(x) { return '<div class="it"><div><b>' + esc(x[0]) + '</b>' + (x[1] ? '<small>' + esc(x[1]) + '</small>' : '') + '</div><span class="pr">' + esc(x[2]) + '</span></div>'; }
