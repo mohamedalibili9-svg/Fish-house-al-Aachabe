@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fish House Al Aachabe · Gueliz · Marrakech</title>
+<meta name="description" content="Fish House Al Aachabe Gueliz — fresh seafood and Moroccan cuisine in Marrakech. Our story, menu, opening hours, location and table reservations.">
+<meta name="theme-color" content="#041a36">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Cairo:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--navy:#0a2a52;--blue:#2e3f9a;--sky:#dbe9f7;--bg:#f7f9fc;--card:#fff;--text:#13233a;--muted:#5b6b80;--line:#dde5ef;--silver:#c5cfdc;--shadow:0 20px 40px -18px rgba(10,42,82,.35)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#07162b;--card:#0e2444;--text:#eaf1fa;--muted:#9fb1c8;--line:#1d3a63;--sky:#0c2342;--shadow:0 20px 40px -18px rgba(0,0,0,.7);--blue:#5f78e0}}
+:root[data-theme="dark"]{--bg:#07162b;--card:#0e2444;--text:#eaf1fa;--muted:#9fb1c8;--line:#1d3a63;--sky:#0c2342;--shadow:0 20px 40px -18px rgba(0,0,0,.7);--blue:#5f78e0}
+*,*::before,*::after{box-sizing:inherit}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Inter,Cairo,system-ui,sans-serif}
+[dir=rtl] body{font-family:Cairo,Inter,sans-serif}
+h1,h2,h3,h4{font-family:"Cormorant Garamond",Cairo,Georgia,serif;margin:0;line-height:1.12}
+a{color:inherit}.wrap{max-width:1080px;margin:auto;padding:0 22px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 80%,transparent);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:10px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 14px "Cormorant Garamond",serif;letter-spacing:.14em}
+.badge{display:grid;place-items:center}
+.badge img{width:48px;height:48px;object-fit:contain}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) nav .badge img,:root:not([data-theme="light"]) .art img{filter:brightness(0) invert(1)}}
+:root[data-theme="dark"] nav .badge img,:root[data-theme="dark"] .art img{filter:brightness(0) invert(1)}
+.brand span{display:none}@media(min-width:760px){.brand span{display:inline}}
+.lang{display:flex;gap:4px}.lang button{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;padding:6px 11px;font:600 12px inherit;cursor:pointer}
+.lang button.on{background:var(--blue);color:#fff;border-color:var(--blue)}
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:600;font-size:13px;letter-spacing:.08em;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform .25s;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:#fff;color:#1d2c7a;box-shadow:0 10px 24px -8px rgba(0,0,0,.4)}
+.btn-blue{background:var(--blue);color:#fff;box-shadow:0 10px 24px -10px var(--blue)}
+.btn-ghost{border-color:rgba(255,255,255,.75);color:#fff}
+nav .btn{padding:9px 14px;font-size:11px;background:var(--blue);color:#fff}
+.hero{position:relative;min-height:calc(100vh - 64px);display:grid;place-items:center;text-align:center;color:#fff;overflow:hidden;background:linear-gradient(180deg,#041a36 0%,#0a3a70 55%,#1c4d9a 100%);perspective:900px}
+.rays{position:absolute;inset:-20% 0 0;background:repeating-linear-gradient(100deg,transparent 0 90px,rgba(160,205,255,.09) 90px 140px);transform:skewX(-14deg);animation:sway 14s ease-in-out infinite alternate}
+@keyframes sway{to{transform:skewX(-8deg) translateX(40px)}}
+.layer{position:absolute;inset:0;transition:transform .25s ease-out;will-change:transform}
+.bub{position:absolute;bottom:-20px;left:var(--x);width:var(--s);height:var(--s);border:1.5px solid rgba(220,238,255,.55);border-radius:50%;animation:up var(--d) linear var(--dl) infinite}
+@keyframes up{to{transform:translateY(-110vh)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,18,38,.5),rgba(7,34,66,.25) 50%,rgba(4,18,38,.72));pointer-events:none}
+.hero .in{position:relative;z-index:2;padding:50px 22px;max-width:820px}
+.hero .badge{margin:0 auto 14px}.hero .badge img{width:130px;height:130px;filter:brightness(0) invert(1) drop-shadow(0 10px 20px rgba(0,0,0,.5))}
+.eyebrow{letter-spacing:.35em;font-size:12px;font-weight:600;color:#b9d3ef;margin-bottom:14px}
+.hero h1{font-size:clamp(38px,8vw,78px);font-weight:700;text-shadow:0 6px 24px rgba(0,0,0,.45)}
+.hero h2{font-size:clamp(21px,3.6vw,33px);font-weight:500;margin:20px 0 12px;font-style:italic;color:#e3eefb}
+.hero p{margin:0 auto 30px;color:#c8daf0;max-width:520px}
+.btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.rise{opacity:0;transform:translateY(24px);animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards}
+.rise:nth-child(2){animation-delay:.1s}.rise:nth-child(3){animation-delay:.2s}.rise:nth-child(4){animation-delay:.3s}.rise:nth-child(5){animation-delay:.4s}.rise:nth-child(6){animation-delay:.5s}
+@keyframes rise{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.rise,.bub,.rays{animation:none;opacity:1;transform:none}}
+section{padding:84px 0}
+.kicker{letter-spacing:.3em;font-size:12px;font-weight:600;color:var(--blue);margin-bottom:12px}
+h2.t{font-size:clamp(32px,5vw,50px);font-weight:600;margin-bottom:18px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.pts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+.pt{padding:14px 16px;border-radius:14px;background:var(--card);border:1px solid var(--line);font-size:14px;font-weight:500}.pt b{color:var(--blue);margin-inline-end:6px}
+.menu{background:var(--sky)}
+.menu .head{text-align:center;max-width:620px;margin:0 auto 40px;color:var(--muted)}
+.stage{container-type:inline-size;perspective:1400px;aspect-ratio:4/5;position:relative}
+.ring{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(-6deg);animation:spin 48s linear infinite}
+.stage:hover .ring{animation-play-state:paused}
+@keyframes spin{to{transform:rotateX(-6deg) rotateY(-360deg)}}
+.ph{position:absolute;left:50%;top:50%;width:56cqw;aspect-ratio:3/4;margin:-37.4cqw 0 0 -28cqw;transform:rotateY(calc(var(--i)*60deg)) translateZ(52cqw);border-radius:16px;overflow:hidden;backface-visibility:hidden;box-shadow:0 24px 50px -18px rgba(0,0,0,.6)}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+@media (prefers-reduced-motion:reduce){.ring{animation:none}}
+.mwrap{container-type:inline-size;max-width:640px;margin:auto}
+.mcard{aspect-ratio:1/1.414;width:100%;background:url(assets/mcard.jpg) center/100% 100% no-repeat;color:#f6f2dc;padding:29cqw 20cqw 8cqw;border-radius:2cqw;box-shadow:var(--shadow);transform:perspective(1200px) rotateX(1.5deg);transition:transform .5s}
+.mcard:hover{transform:none}
+.mcard h3{text-align:center;font:500 6cqw "Cormorant Garamond",Cairo,serif;letter-spacing:.18em;text-transform:uppercase;margin:0 0 2.5cqw}
+.cat{text-align:center;font:italic 500 3.6cqw "Cormorant Garamond",Cairo,serif;color:#fff;margin:2cqw 0 1.2cqw;letter-spacing:.06em}
+.it{display:flex;justify-content:space-between;gap:2cqw;align-items:baseline;margin-bottom:1.4cqw}
+.it b{font:600 3.2cqw "Cormorant Garamond",Cairo,serif;letter-spacing:.03em}
+.it small{display:block;font:italic 2.3cqw "Cormorant Garamond",Cairo,serif;color:#cfd8f5;line-height:1.25}
+.it .pr{font:700 3.1cqw "Cormorant Garamond",serif;white-space:nowrap}
+.loc{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.pin{border-radius:24px;padding:34px;background:linear-gradient(150deg,#1e3190,#0a2a52);color:#fff;box-shadow:var(--shadow);text-align:center}
+.pin svg{width:54px;margin-bottom:10px}.pin p{margin:6px 0 20px;color:#cfdcf7}
+.res{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:start}
+.lead{color:var(--muted)}
+form,.done{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:30px;box-shadow:var(--shadow)}
+label{display:block;font-size:13px;font-weight:600;margin:0 0 6px}
+input,select{width:100%;padding:13px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--text);font:inherit;margin-bottom:16px}
+input:focus,select:focus{outline:2px solid var(--blue);border-color:transparent}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.hint{font-size:12.5px;color:var(--muted);margin:-8px 0 16px}
+.pay{display:grid;gap:10px;margin-bottom:16px}
+.opt{display:flex;gap:12px;align-items:flex-start;padding:14px;border:1.5px solid var(--line);border-radius:14px;cursor:pointer;font-weight:400;margin:0}
+.opt input{width:auto;margin:4px 0 0}.opt small{display:block;color:var(--muted)}.opt.off{opacity:.55;cursor:not-allowed}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:13.5px}.chk input{width:auto;margin-top:4px}
+form .btn{width:100%;padding:16px;font-size:14px}
+.err{color:#c0392b;font-size:13.5px;min-height:20px;margin:8px 0}
+.done{text-align:center;display:none}.done h2{font-size:42px;margin:10px 0}
+.tick{width:64px;height:64px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:30px;margin:auto}
+dl{text-align:start;margin:24px 0;display:grid;grid-template-columns:auto 1fr;gap:10px 18px;font-size:15px}dt{color:var(--muted)}dd{margin:0;font-weight:600}
+.status{padding:12px 14px;border-radius:12px;background:var(--sky);font-size:13.5px;text-align:start;margin-bottom:16px}
+.acts{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}.acts .btn{width:auto;padding:12px 18px;font-size:12px}
+footer{background:var(--navy);color:#b9d3ef;padding:46px 0;text-align:center;font-size:14px}
+footer b{display:block;color:#fff;font:600 22px "Cormorant Garamond",serif;letter-spacing:.18em;margin-bottom:8px}
+#pick{position:fixed;inset:0;z-index:100;background:linear-gradient(180deg,#041a36,#1c4d9a);display:grid;place-items:center;text-align:center;color:#fff;padding:24px}
+#pick .badge{margin:0 auto 18px}#pick .badge img{width:140px;height:140px;filter:brightness(0) invert(1)}
+#pick p{color:#c8daf0;margin:6px 0 22px}#pick .btns .btn{min-width:130px}
+.sig{max-width:520px;margin:auto;border-radius:18px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(10,42,82,.6);transform:perspective(1200px) rotateY(-3deg);transition:transform .5s}.sig:hover{transform:none}.sig img{display:block;width:100%;height:auto}
+.soc{display:flex;gap:10px;margin-top:14px}.soc a{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--blue);color:#fff;transition:transform .25s}.soc a:hover{transform:translateY(-3px)}.soc svg{width:20px;height:20px;fill:currentColor}
+footer .soc{justify-content:center}footer .soc a{background:rgba(255,255,255,.16)}footer a{text-decoration:none}
+@media (max-width:820px){.about,.res,.loc{grid-template-columns:1fr}.stage{max-width:420px;margin:auto}section{padding:62px 0}}
+
+/* ===== UNDERWATER WORLD ===== */
+:root,:root[data-theme="light"],:root[data-theme="dark"]{--bg:#041a36;--card:rgba(8,30,66,.55);--text:#eaf4ff;--muted:#a9c4e6;--line:rgba(160,205,255,.22);--sky:transparent;--blue:#4f6fe0;--shadow:0 24px 50px -20px rgba(0,0,0,.65)}
+html{background:#031428}
+body{background:transparent;color:var(--text)}
+#sea{position:fixed;inset:0;z-index:-3;overflow:hidden;background:#031a3a}
+#sea video{position:absolute;left:50%;top:50%;min-width:100%;min-height:100%;width:auto;height:auto;transform:translate(-50%,-50%) scale(var(--zoom,1.06));object-fit:cover;will-change:transform}
+#tint{position:fixed;inset:0;z-index:-2;pointer-events:none;background:linear-gradient(180deg,rgba(2,22,52,.30) 0%,rgba(3,28,66,.55) 50%,rgba(1,10,28,.80) 100%);opacity:var(--deep,.6)}
+#caustic{position:fixed;inset:-20% 0 0;z-index:-1;pointer-events:none;background:repeating-linear-gradient(105deg,transparent 0 110px,rgba(170,215,255,.07) 110px 170px);mix-blend-mode:screen;animation:sway 16s ease-in-out infinite alternate}
+#bubs{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+#bubs i{position:absolute;bottom:-30px;left:var(--x);width:var(--s);height:var(--s);border-radius:50%;border:1.5px solid rgba(220,238,255,.5);background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.35),rgba(255,255,255,0) 60%);animation:up var(--d) linear var(--dl) infinite;filter:blur(var(--b,0px))}
+nav,section,footer,header{position:relative;z-index:1}
+nav{background:rgba(3,20,44,.82);border-bottom:1px solid var(--line)}
+.hero{background:transparent!important}
+body.hasvid .hero .layer,body.hasvid .hero .rays,body.hasvid .hero svg{display:none}
+.hero::after{background:linear-gradient(180deg,rgba(2,14,34,.35),rgba(2,22,52,.10) 45%,rgba(2,14,34,.55))}
+section{background:rgba(2,14,34,.34)}
+.lead{color:#cfe0f6}
+.menu{background:linear-gradient(180deg,rgba(2,16,38,.35),rgba(2,16,38,.55))!important;backdrop-filter:blur(3px)}
+.pt,.pin,form,.done{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);background:rgba(6,26,58,.55)}
+.pin{background:linear-gradient(150deg,rgba(30,49,144,.75),rgba(8,30,66,.75))}
+input,select{background:rgba(2,16,38,.55);color:var(--text);border-color:var(--line)}
+input::placeholder{color:#7f9bc4}
+.status{background:rgba(79,111,224,.2)}
+.opt{background:rgba(2,16,38,.35)}
+.kicker{color:#8fc0ff}
+.sig,.mcard,.ph{box-shadow:0 30px 60px -20px rgba(0,0,0,.8)}
+footer{background:rgba(2,12,30,.78);backdrop-filter:blur(8px)}
+.lang button{background:rgba(6,26,58,.6);color:#eaf4ff}
+nav .badge img,.hero .badge img,#pick .badge img{filter:brightness(0) invert(1)}
+@media (prefers-reduced-motion:reduce){#caustic,#bubs i{animation:none}}
+.res,.loc,.about{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+@media (max-width:820px){.res,.loc,.about{grid-template-columns:minmax(0,1fr)}}
+.row>div{min-width:0}
+html,body{overflow-x:hidden}
+.res .lead,.loc .lead,.about .lead,.menu .head,h2.t{text-shadow:0 2px 14px rgba(0,10,30,.85)}
+
+/* ===== FUTURISTIC 4D LAYER ===== */
+:root{--glow:rgba(90,160,255,.55);--glow2:rgba(120,220,255,.35)}
+nav,.btn,.kicker,.eyebrow,.lang button{font-family:"Space Grotesk",Inter,Cairo,sans-serif}
+#prog{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(var(--p,0));z-index:60;background:linear-gradient(90deg,#4f6fe0,#7fe3ff);box-shadow:0 0 14px var(--glow)}
+#spot{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(circle 260px at var(--mx,50%) var(--my,40%),rgba(130,200,255,.20),transparent 70%);mix-blend-mode:screen;transition:opacity .4s}
+nav{box-shadow:0 1px 0 var(--line),0 10px 30px -14px rgba(0,0,0,.7)}
+/* neon glass cards */
+.pt,.pin,form,.done,.sig,.mcard{position:relative;border:1px solid rgba(140,200,255,.28)!important;box-shadow:0 0 0 1px rgba(79,111,224,.12),0 0 28px -6px var(--glow),0 30px 60px -22px rgba(0,0,0,.85),inset 0 1px 0 rgba(255,255,255,.12)!important}
+.pt::after,.pin::after,form::after,.done::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(120deg,rgba(255,255,255,.10),transparent 38%,transparent 70%,rgba(120,220,255,.10))}
+.pt{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}.pt:hover{transform:translateY(-4px) translateZ(0);box-shadow:0 0 34px -4px var(--glow),0 24px 40px -18px #000!important}
+/* tilt */
+.tilt{transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateZ(0)!important;transition:transform .18s ease-out;will-change:transform}
+.tilt.rest{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+/* buttons */
+.btn{position:relative;overflow:hidden;isolation:isolate}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s}
+.btn:hover::before{transform:translateX(120%)}
+.btn-blue,nav .btn{background:linear-gradient(135deg,#4f6fe0,#2e3f9a);box-shadow:0 0 0 1px rgba(160,200,255,.35),0 0 24px -2px var(--glow),0 12px 26px -10px #000}
+.btn-primary{box-shadow:0 0 28px -4px rgba(180,225,255,.8),0 10px 24px -8px rgba(0,0,0,.5)}
+.btn-ghost{background:rgba(255,255,255,.06);backdrop-filter:blur(8px);box-shadow:0 0 18px -6px var(--glow2)}
+/* headings */
+h2.t{background:linear-gradient(180deg,#fff 20%,#9ccaff);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 4px 16px rgba(0,20,50,.8))}
+.kicker::before{content:"";display:inline-block;width:26px;height:1px;background:linear-gradient(90deg,transparent,#8fc0ff);vertical-align:middle;margin-inline-end:10px}
+.hero h1{background:linear-gradient(180deg,#fff 30%,#a9d2ff);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 8px 28px rgba(0,30,80,.8))}
+.hero .badge img{animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px) rotateZ(-2deg)}}
+/* hero depth */
+.hero .in{transform:translate3d(0,calc(var(--sy,0)*-0.12px),0);opacity:calc(1 - var(--sy,0)/900);will-change:transform,opacity}
+.hero::before{content:"";position:absolute;inset:auto 0 0;height:160px;z-index:1;background:linear-gradient(180deg,transparent,rgba(2,14,34,.65))}
+.stage .ph{box-shadow:0 0 26px -6px var(--glow),0 24px 50px -18px #000;border:1px solid rgba(160,210,255,.35)}
+/* reveal */
+.rv{opacity:0;transform:translate3d(0,34px,0) scale(.97);filter:blur(6px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1),filter .9s;transition-delay:var(--dd,0s)}
+.rv.in{opacity:1;transform:none;filter:none}
+.no-js .rv{opacity:1;transform:none;filter:none}
+/* mobile */
+.brand .badge{display:grid!important}
+@media (max-width:820px){
+ .stage{width:min(100%,380px);margin:0 auto 10px}
+ #spot{display:none}
+ .btns .btn{width:100%;max-width:340px;text-align:center}
+ .hero .badge img{width:104px;height:104px}
+ nav .wrap{height:58px}
+ section{padding:56px 0}
+ .pts{grid-template-columns:1fr 1fr}
+ input,select{font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;filter:none;transition:none}.hero .badge img{animation:none}.tilt{transform:none!important}.hero .in{transform:none;opacity:1}#spot{display:none}}
+
+/* ===== THE DIVE ===== */
+#grain{position:fixed;inset:0;z-index:3;pointer-events:none;opacity:.10;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .9 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+#abyss{position:fixed;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(ellipse at 50% 30%,rgba(0,6,18,.55),#000 78%);opacity:var(--ab,0)}
+#shaft{position:fixed;left:0;right:0;top:0;height:100vh;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(170,220,255,.55),rgba(120,190,255,.12) 60%,transparent);clip-path:polygon(38% 0,62% 0,88% 100%,12% 100%);filter:blur(26px);mix-blend-mode:screen;opacity:var(--sh,.7)}
+@media (max-width:820px){footer{padding-bottom:110px}}
+
+/* ===== SURFACE -> DIVE ===== */
+#surf{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;will-change:clip-path}
+#surf img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 57%;transform:scale(var(--ps,1));transform-origin:62% 62%}
+#surf::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(2,20,48,.42),rgba(2,20,48,.08) 52%,rgba(2,20,48,0)),linear-gradient(180deg,rgba(2,20,48,.28),transparent 28%,rgba(2,20,48,.42))}
+#foam{position:fixed;left:0;right:0;top:0;height:46px;margin-top:-23px;z-index:-1;pointer-events:none;will-change:transform;opacity:var(--fo,1)}
+#foam svg{position:absolute;left:0;top:0;width:200%;height:100%;animation:drift 7s linear infinite}
+@keyframes drift{to{transform:translateX(-50%)}}
+#wlight{position:fixed;left:0;right:0;top:0;height:200px;z-index:-1;pointer-events:none;will-change:transform;opacity:var(--fo,1);background:linear-gradient(180deg,rgba(150,245,240,.55),rgba(60,200,215,.18) 45%,transparent);mix-blend-mode:screen}
+.hero{background:transparent!important}
+#tint{background:var(--dc,rgba(10,120,150,.18))!important;opacity:1!important}
+#caustic{opacity:var(--cs,1)}
+#bubs{opacity:var(--uw,0)}
+#abyss{background:radial-gradient(ellipse at 50% 38%,rgba(0,8,22,.22) 0%,rgba(0,4,12,.78) 58%,#000 100%)!important}
+#rocks{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:calc(var(--rk,0)*var(--uw,0))}
+#rocks svg{position:absolute;bottom:0;height:46vh;width:auto;fill:#02101f;filter:drop-shadow(0 0 18px rgba(40,140,170,.25))}
+#rocks .rl{left:-4vw}#rocks .rr{right:-6vw;transform:scaleX(-1);height:38vh}
+@media (min-width:821px){.hero{place-items:center start!important;text-align:left!important}.hero .in{margin-left:max(22px,calc((100vw - 1080px)/2));max-width:560px;text-align:left}.hero .btns{justify-content:flex-start}.hero .badge{margin:0 0 14px!important}.hero p{margin-left:0!important}.hero h1{font-size:clamp(38px,6vw,70px)}}
+@media (max-width:820px){#surf img{object-position:60% 50%}.hero{place-items:start center!important}.hero .badge,.hero .eyebrow,.hero p{display:none}.hero .in{padding-top:13vh;padding-bottom:96px}.hero h1{font-size:34px}.hero h2{font-size:19px;margin:10px 0 6px}.hero p{margin:0 auto 16px;font-size:14px}.hero .btns{gap:10px}.hero .btns .btn{padding:12px 20px}}
+@media (prefers-reduced-motion:reduce){#foam svg{animation:none}}
+/* ===== LOCATION BUTTON + DIVER ===== */
+#fab{position:fixed;right:max(34px,env(safe-area-inset-right));bottom:max(34px,env(safe-area-inset-bottom));z-index:70;pointer-events:none}
+#fab a.loc{position:relative;pointer-events:auto;display:inline-flex;align-items:center;gap:10px;height:50px;padding:0 22px 0 16px;border-radius:999px;text-decoration:none;color:#fff;font:700 12.5px "Space Grotesk",Inter,Cairo,sans-serif;letter-spacing:.12em;white-space:nowrap;background:linear-gradient(135deg,#5b7cf0,#2e3f9a);box-shadow:0 0 0 1px rgba(170,210,255,.55),0 0 26px 2px var(--glow),0 14px 26px -10px #000;transition:transform .3s,box-shadow .3s}
+#fab a.loc:hover{transform:translateY(-2px) scale(1.05);box-shadow:0 0 0 1px #fff,0 0 38px 6px var(--glow),0 18px 30px -10px #000}
+#fab a.loc:focus-visible{outline:3px solid #fff;outline-offset:4px}
+#fab a.loc svg{width:20px;height:20px;fill:#fff;flex:none}
+#fab a.loc::after{content:"";position:absolute;inset:-5px;border-radius:inherit;border:2px solid rgba(140,200,255,.5);animation:ping 2.6s ease-out infinite;pointer-events:none}
+@keyframes ping{from{transform:scale(.96);opacity:.9}to{transform:scale(1.12,1.4);opacity:0}}
+#diver{position:absolute;left:0;top:0;width:40px;height:20px;margin:-10px 0 0 -20px;pointer-events:none;will-change:transform;z-index:-1}
+#diver svg{width:40px;height:20px;overflow:visible;filter:drop-shadow(0 1px 3px rgba(0,0,0,.65))}
+.kk{transform-box:fill-box;transform-origin:100% 50%}
+.kk.a{animation:kick .45s ease-in-out infinite alternate}.kk.b{animation:kick .45s ease-in-out infinite alternate-reverse}
+@keyframes kick{from{transform:rotate(-16deg)}to{transform:rotate(16deg)}}
+.scr{animation:glow 1.5s ease-in-out infinite alternate}@keyframes glow{from{opacity:.55}to{opacity:1}}
+.bb{animation:bub 1.4s linear infinite}.bb.two{animation-delay:.7s}@keyframes bub{from{transform:translate(0,0);opacity:.9}to{transform:translate(-8px,-7px);opacity:0}}
+@media (max-width:820px){#fab{right:max(26px,env(safe-area-inset-right));bottom:max(30px,env(safe-area-inset-bottom))}#fab a.loc{height:44px;padding:0 16px 0 12px;font-size:11px;letter-spacing:.09em}#diver{transform-origin:center}}
+@media (prefers-reduced-motion:reduce){.kk,.bb,#fab a.loc::after{animation:none}}
+</style>
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="paint" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="5" xChannelSelector="R" yChannelSelector="G"/></filter></defs></svg>
+<div id="abyss"></div><div id="shaft"></div><div id="grain"></div>
+
+<div id="rocks" aria-hidden="true"><svg class="rl" viewBox="0 0 300 320"><path d="M0 320V140C20 110 40 100 62 108C74 70 110 50 138 66C150 38 186 30 206 54C230 62 250 96 244 130C268 150 290 190 300 230V320Z"/></svg><svg class="rr" viewBox="0 0 300 320"><path d="M0 320V180C26 150 52 120 90 126C104 92 150 76 176 104C206 96 238 126 236 160C262 176 284 214 300 250V320Z"/></svg></div>
+<div id="prog"></div><div id="spot"></div><div id="sea"><video id="bgv" muted loop playsinline autoplay preload="auto" poster="assets/poster.jpg" aria-hidden="true"></video></div><div id="tint"></div><div id="caustic"></div><div id="surf" aria-hidden="true"><img src="assets/surf.webp" alt="" decoding="async"></div>
+<div id="wlight"></div><div id="foam" aria-hidden="true"><svg viewBox="0 0 800 46" preserveAspectRatio="none"><path d="M0 23q25-16 50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" opacity=".9"/><path d="M0 28q25-14 50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0" fill="none" stroke="#9ff3f0" stroke-width="2" opacity=".55"/></svg></div>
+<div id="bubs"></div>
+<div id="pick"><div><div class="badge"><img src="assets/logo.png" alt="Fish House Al Aachabe"></div>
+<h2 style="font-size:34px">Choose your language · Choisissez votre langue · اختر لغتك</h2><p class="who">GUELIZ · MARRAKECH</p>
+<div class="btns"><button class="btn btn-primary" data-l="en">English</button><button class="btn btn-primary" data-l="fr">Français</button><button class="btn btn-primary" data-l="ar">العربية</button></div></div></div>
+
+<nav><div class="wrap"><a class="brand" href="#top"><span class="badge"><img src="assets/logo.png" alt="Fish House Al Aachabe logo" width="48" height="48"></span><span>FISH HOUSE AL AACHABE</span></a>
+<div class="lang"><button data-l="en">EN</button><button data-l="fr">FR</button><button data-l="ar">عربي</button></div>
+<a class="other nav-other" href="https://fishhousealaachabe.vercel.app/" data-other data-i="other_btn"></a><a class="btn" href="#reserve" data-i="btn_res"></a></div></nav>
+
+<header class="hero" id="top">
+<div class="rays"></div><div class="layer" data-d="6" id="far"></div><div class="layer" data-d="14" id="mid"></div><div class="layer" data-d="26" id="near"></div>
+<div class="in">
+<div class="badge rise"><img src="assets/logo.png" alt="" width="130" height="130"></div>
+<div class="eyebrow rise" data-i="eyebrow"></div>
+<h1 class="rise">FISH HOUSE AL AACHABE</h1>
+<h2 class="rise" data-i="hero_h2"></h2>
+<p class="rise" data-i="hero_p"></p>
+<div class="btns rise"><a class="btn btn-primary" href="#reserve" data-i="btn_res"></a><a class="btn btn-ghost" href="#menu" data-i="btn_menu"></a></div>
+<a class="other hero-other" href="https://fishhousealaachabe.vercel.app/" data-other data-i="other_btn"></a>
+</div></header>
+
+<section id="about"><div class="wrap about">
+<div class="stage" aria-label="Fish and seafood gallery"><div class="ring"><div class="ph" style="--i:0"><img src="assets/ph0.jpg" alt="Fresh fish and seafood" loading="lazy"></div><div class="ph" style="--i:1"><img src="assets/ph1.jpg" alt="Fresh fish and seafood" loading="lazy"></div><div class="ph" style="--i:2"><img src="assets/ph2.jpg" alt="Fresh fish and seafood" loading="lazy"></div><div class="ph" style="--i:3"><img src="assets/ph3.jpg" alt="Fresh fish and seafood" loading="lazy"></div><div class="ph" style="--i:4"><img src="assets/ph4.jpg" alt="Fresh fish and seafood" loading="lazy"></div><div class="ph" style="--i:5"><img src="assets/ph5.jpg" alt="Fresh fish and seafood" loading="lazy"></div></div></div>
+<div><div class="kicker" data-i="about_k"></div><h2 class="t" data-i="about_h"></h2>
+<p class="lead" data-i="about_p"></p>
+<div class="pts st"><div class="pt"><b data-i="st1"></b><small data-i="st1s"></small></div><div class="pt"><b data-i="st2"></b><small data-i="st2s"></small></div><div class="pt"><b data-i="st3"></b><small data-i="st3s"></small></div></div></div>
+</div></section>
+
+<section class="menu" id="menu"><div class="wrap">
+<div class="head"><div class="kicker" data-i="menu_k"></div><h2 class="t" data-i="menu_h"></h2><p data-i="menu_p"></p></div>
+<div class="gtabs" id="gtabs" role="tablist"></div>
+<div class="gwrap"><div class="gcard" id="gcard" role="tabpanel"><div class="gc-top"><h3 id="gt"></h3></div><div class="gc-body" id="gb"></div><div class="gc-bot"></div></div></div>
+<p class="gnote" data-i="menu_note"></p>
+<div style="text-align:center;margin-top:32px"><a class="btn btn-blue" href="#reserve" data-i="btn_res"></a></div>
+</div></section>
+
+<section id="location"><div class="wrap loc">
+<div><div class="kicker" data-i="loc_k"></div><h2 class="t" data-i="loc_h"></h2><p class="lead" data-i="loc_p"></p><p class="lead" id="addr" style="font-weight:600"></p>
+<div class="hours"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm.8 5v5.2l4.1 2.4-.8 1.3-4.9-2.9V7z"/></svg><div><b data-i="hours_k"></b><span class="hd" data-i="hours_days"></span><span class="ht" data-i="hours_t"></span></div></div>
+<p class="lead"><a href="tel:+212664553381">☎ <span dir="ltr">+212 (0) 6 64 55 33 81</span></a><br><a href="mailto:alaachabefish2@gmail.com">✉ alaachabefish2@gmail.com</a></p><div class="soc"></div>
+<p class="lead"><a class="other" href="https://fishhousealaachabe.vercel.app/" data-other data-i="other_btn"></a></p></div>
+<div class="pin" style="background-image:linear-gradient(180deg,rgba(4,20,48,.30),rgba(4,20,48,.86) 72%),url(assets/loc-gueliz.jpg);background-size:cover;background-position:center"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><h3 style="font-size:30px">Fish House Al Aachabe</h3><p>Gueliz · Marrakech, Morocco</p><a class="btn btn-primary maplink" id="maps" target="_blank" rel="noopener" data-i="loc_btn"></a></div>
+</div></section>
+
+<section id="reserve" style="padding-top:0"><div class="wrap res">
+<div><div class="kicker" data-i="res_k"></div><h2 class="t" data-i="btn_res_t"></h2>
+<p class="lead" data-i="res_lead"></p><p class="lead" id="contactLine"></p></div>
+<div>
+<form id="f" novalidate>
+<label for="name" data-i="f_name"></label><input id="name" autocomplete="name">
+<div class="row"><div><label for="email" data-i="f_email"></label><input id="email" type="email" autocomplete="email"></div><div><label for="wa" data-i="f_wa"></label><input id="wa" type="tel" placeholder="+212 …"></div></div>
+<div class="hint" data-i="f_hint"></div>
+<div class="row"><div><label for="date" data-i="f_date"></label><input id="date" type="date"></div><div><label for="time" data-i="f_time"></label><input id="time" type="time"></div></div>
+<label for="guests" data-i="f_guests"></label><input id="guests" type="number" min="1" step="1" inputmode="numeric" value="2" autocomplete="off">
+<label data-i="f_pay"></label>
+<div class="pay">
+<label class="opt"><input type="radio" name="pay" value="restaurant" checked><span><span data-i="pay_rest"></span><small data-i="pay_rest_s"></small></span></label>
+<label class="opt"><input type="radio" name="pay" value="wa"><span><span data-i="pay_wa"></span><small data-i="pay_wa_s"></small></span></label>
+<label class="opt" id="onlineOpt"><input type="radio" name="pay" value="online"><span><span data-i="pay_on"></span><small id="onlineNote"></small></span></label>
+</div>
+<label class="chk"><input type="checkbox" id="ok"><span data-i="f_ok"></span></label>
+<div class="err" id="err" role="alert"></div>
+<button class="btn btn-blue" id="sendbtn" type="submit" data-i="btn_res"></button>
+</form>
+<div class="done" id="done" aria-live="polite"><div class="tick">✓</div><h2 id="doneh"></h2><dl id="sum"></dl><div class="status" id="status"></div><div class="acts" id="acts"></div><p style="margin-top:22px;color:var(--muted)" data-i="done_p"></p></div>
+</div></div></section>
+
+<div id="fab"><a class="loc" id="fabgo" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span id="fablabel">FIND OUR LOCATION</span></a><div id="diver"><svg viewBox="0 0 44 22" aria-hidden="true"><g class="kk a"><path d="M10 10L4 8" stroke="#0b1d3f" stroke-width="2.6" stroke-linecap="round"/><path d="M4 8L-3 4L-2 11Z" fill="#35e0d0" stroke="#050b18" stroke-width="1.3" stroke-linejoin="round"/></g><g class="kk b"><path d="M10 12L4 14" stroke="#16295c" stroke-width="2.6" stroke-linecap="round"/><path d="M4 14L-3 11L-2 18Z" fill="#ff4fa3" stroke="#050b18" stroke-width="1.3" stroke-linejoin="round"/></g><rect x="12" y="3" width="14" height="5" rx="2.5" fill="#e8b84a" stroke="#050b18" stroke-width="1.2"/><ellipse cx="20" cy="11.5" rx="11" ry="5" fill="#2f4fbf" stroke="#050b18" stroke-width="1.3"/><path d="M28 12.5L38 13" stroke="#f2c9a0" stroke-width="2.4" stroke-linecap="round"/><rect x="37.5" y="9" width="5" height="8" rx="1.2" fill="#101a38" stroke="#bfe3ff" stroke-width=".7"/><rect class="scr" x="38.4" y="10" width="3.2" height="5.6" rx=".6" fill="#8fdcff"/><circle cx="32" cy="9.5" r="5" fill="#f2c9a0" stroke="#050b18" stroke-width="1.2"/><path d="M33 6.6h6a1 1 0 0 1 1 1V10a1 1 0 0 1-1 1h-6Z" fill="#8fe9ff" stroke="#050b18" stroke-width="1"/><circle class="bb" cx="9" cy="6" r="1.3" fill="#d8f4ff"/><circle class="bb two" cx="6" cy="9" r="1" fill="#d8f4ff"/></svg></div></div>
+<footer><div class="wrap"><b>FISH HOUSE AL AACHABE · GUELIZ</b><div><a href="tel:+212664553381" dir="ltr">+212 (0) 6 64 55 33 81</a> · <a href="mailto:alaachabefish2@gmail.com">alaachabefish2@gmail.com</a></div><div class="soc"></div><p style="margin:14px 0 0" data-i="foot"></p><p style="margin:10px 0 0"><a class="other" href="https://fishhousealaachabe.vercel.app/" data-other data-i="other_btn"></a></p></div></footer>
+
+<script src="js/strings.js"></script>
+<script src="js/strings.add.js"></script>
+<script src="js/menu-gue.js"></script>
+<script src="js/site.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

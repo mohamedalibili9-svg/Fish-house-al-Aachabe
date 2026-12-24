@@ -1,29 +1,16 @@
 # Fish House Al Aachabe
 
-One project, two restaurants.
+Two restaurant websites in one repository. Both are plain static sites (no build step) and use the same design.
 
-- `/` opens with the underwater language screen and the dive, then two cards: **Majorelle** and **Gueliz**.
-- **Gueliz** card enters the Gueliz website (this root folder).
-- **Majorelle** card opens the Majorelle website, which lives in the `majorelle/` folder (`/majorelle/`).
+| Folder | Restaurant | Vercel project | Address |
+|---|---|---|---|
+| `majorelle/` | Majorelle, Marrakech | `fish_house_al_aachabe` | https://fishhousealaachabe.vercel.app/ |
+| `gueliz/` | Gueliz, Marrakech | `fishhousealaachabe-gueliz` | https://fishhousealaachabe-gueliz.vercel.app/ |
 
-Plain static site, no build step. Deploy on Vercel as **Framework: Other**, leave build settings empty, Root Directory empty.
+Each Vercel project has **Root Directory** set to its own folder (`majorelle` or `gueliz`), Framework **Other**, and empty build settings. A push to `main` redeploys both.
 
-## Where things are
-| What | Where |
-|---|---|
-| Gueliz settings: phone, email, Formspree, Maps links, socials, card photos | `js/config.js` |
-| Texts EN / FR / AR | `js/i18n.js` |
-| Gueliz menu (from the supplied PDF) | `js/menu-data.js`, `menu.pdf` |
-| Opening animation | `js/intro.js` |
-| Gueliz site logic and form | `js/app.js` |
-| Design | `css/style.css` |
-| Majorelle website (its own page and assets) | `majorelle/` |
+Inside each folder:
 
-## Run locally
-```
-python3 -m http.server 8000
-```
-Test links: `/?locations` (skip the dive), `/?skip` (straight to Gueliz), `/?nogl` (no-WebGL fallback).
-
-## Reservations
-Gueliz posts to Formspree `https://formspree.io/f/mrpkoogr`; success shows only after Formspree confirms. No keys or secrets are stored here.
+- `js/site.js` holds everything specific to that restaurant: phone, email, WhatsApp, Formspree address, Google Maps link, texts, opening hours and menu.
+- `js/strings.js` and `js/strings.add.js` hold the shared texts in English, French and Arabic.
+- `assets/` holds the pictures and the two hero videos. To use a real photo of the restaurant on the Location card, replace `assets/loc-majorelle.jpg` or `assets/loc-gueliz.jpg` with a photo of the same name.
